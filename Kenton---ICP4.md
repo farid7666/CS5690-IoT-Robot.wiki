@@ -46,4 +46,6 @@ Eventually, what we found that worked was enabling two factor authentication on 
 ![](https://image.ibb.co/nJUTup/Gmail.png)
 
 
-
+***
+# Links to other wiki-pages:  
+[Farid](https://github.com/farid7666/CS5690-IoT-Robot/wiki/ICP-4-(Introduction-to-Node-Red)-Farid)
