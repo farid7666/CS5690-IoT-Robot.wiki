@@ -8,7 +8,8 @@ Description:
 4. Second one was to show weather with openweathermap platform in the debug window.
 5. In third project we send the weather update to twitter and gmail.
 
-The link of the screenshots and node-red flows in Github: [Github link](https://github.com/farid7666/CS5690-IoT-Robot/tree/master/ICP4)
+The link of the screenshots and node-red flows in Github: [flows](https://github.com/farid7666/CS5690-IoT-Robot/commit/9e86b5d82d7c62d7dc4e713e0aefed8fee49033c#diff-92224c018dc4e923d2508985527e2584)  
+[Screenshots](https://github.com/farid7666/CS5690-IoT-Robot/commit/62934f94581c80cd4b046530f3144fa5a70a76ab#diff-92224c018dc4e923d2508985527e2584)
 
 Conclusion:
 From this lecture, we have learned how to create node-red flows, how to install new flows and how to use them with security keys.  
