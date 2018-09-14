@@ -48,4 +48,6 @@ Eventually, what we found that worked was enabling two factor authentication on 
 
 ***
 # Links to other wiki-pages:  
-[Farid](https://github.com/farid7666/CS5690-IoT-Robot/wiki/ICP-4-(Introduction-to-Node-Red)-Farid)
+[Farid](https://github.com/farid7666/CS5690-IoT-Robot/wiki/ICP-4-(Introduction-to-Node-Red)-Farid)  
+[Mihir](https://github.com/mihirpitale/icp-files-new/wiki)  
+[Zarin](https://github.com/farid7666/CS5690-IoT-Robot/wiki/ICP4_Node_red_Zarin)
