@@ -93,6 +93,12 @@ Kenton, Farid
 Mihir  
 ### Feature (Warning)  
 Zarin  
+### Wifi Module  
+Farid, Zarin  
+### Thingspeak  
+Kenton, Farid  
+### Exploring Platform Options  
+Farid, Kenton, Zarin, Mihir  
 ### Documentation  
 Kenton, Zarin  
 
