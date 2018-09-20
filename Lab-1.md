@@ -1,4 +1,4 @@
-## General Objective:  
+# General Objective:  
 Create a weather station combining all of the sensors from the ICPs and send the data to an IoT cloud server.  
 
 The idea was to use a platform other than Thingspeak for hosting the data, but we ran into problems left and right while trying to get our data hosted. We were eventually forced to simply use Thingspeak as our visualization for the project. Please see the relevant section below for all of the different platforms we tried and the issues we had while trying to get it working.
