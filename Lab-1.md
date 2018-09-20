@@ -15,10 +15,27 @@ The idea was to use a platform other than Thingspeak for hosting the data, but w
 * esp8266 Wifi Module
 
 ## Circuit  
-(insert picture of circuit)  
+
+The circuit just connects every sensor back to the Arduino Uno and connects button switches in order to turn the circuit on and off.  
+ 
+![](https://image.ibb.co/fGPk4z/Circuit.jpg)  
+_The circuit shown with every sensor visible_  
+  
+![](https://image.ibb.co/i7vExK/LCD.jpg)  
+_The LCD displaying a reading for humidity_  
+
+![](https://image.ibb.co/kB9wBe/Visualization.jpg)   
+_The visualization of the data on Thingspeak_
+  
+
+## Code  
+The code simply connects to a hotspot on one of our phones and then loops, reading from every sensor and sending the data to Thingspeak.   
+  
+
+![](https://image.ibb.co/g2vExK/Code.jpg)
 
 ## Video  
-(insert video)  
+[https://www.youtube.com/watch?v=uTjkYM3YsTU&feature=youtu.be](https://www.youtube.com/watch?v=uTjkYM3YsTU&feature=youtu.be)
 
 # Issues Faced  
 ## esp8266 Module Issues  
@@ -67,16 +84,16 @@ While this platform is incredibly simple and easy to work with, there is no opti
 ### Blynk
 We were almost able to utilize this platform but got a "failed to disable echo{1619}" error while trying to use the libraries made for the Uno. After googling, the problem is most commonly caused by connecting the esp8266 module incorrectly. After checking our connections many times, we deduced that this could not be the problem but were unable to proceed from that point.
 ***  
-# Team Member Contribution
-## Circuit Connection  
+## Team Member Contribution
+### Circuit Connection  
 Farid, Kenton, Mihir, Zarin  
-## Coding  
+### Coding  
 Kenton, Farid  
-## Feature (On / Off)  
+### Feature (On / Off)  
 Mihir  
-## Feature (Warning)  
+### Feature (Warning)  
 Zarin  
-## Documentation  
+### Documentation  
 Kenton, Zarin  
 
 
