@@ -63,6 +63,7 @@ Creating an html page
 
 Method:
 * Flow was created according to the above mentioned figure.
+* Appropriate code was given to the template (introduction page) node. 
 * Upon insertion, a html page was created.
 
 ![html_output](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/html_output.PNG)
