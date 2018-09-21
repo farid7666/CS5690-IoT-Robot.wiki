@@ -30,3 +30,15 @@ Methods:
 * Which is changed to "Bye" by the "change" command.
 
 ![change_node_output](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/change_node_output.PNG)
+
+### Problem 3:
+
+Use of Range in flow.
+
+![Range problem](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/range_problem.PNG)
+
+Methods:
+
+* Range node is used to give the input range and output range.
+
+![range output](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/range_output.PNG)
