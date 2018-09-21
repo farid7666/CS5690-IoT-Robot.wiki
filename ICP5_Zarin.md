@@ -18,3 +18,15 @@ Methods:
 * Depending on the number range, different switch case is initialized.
 
 ![Output for random number generator](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/Random_Number_output.PNG)
+
+### Problem 2:
+
+Use of change node in your flow.
+
+![Change node problem](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/Random_Number_problem.PNG)
+
+Methods:
+* Input is "Hello".
+* Which is changed to "Bye" by the "change" command.
+
+![change_node_output](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/change_node_output.PNG)
