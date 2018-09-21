@@ -42,3 +42,15 @@ Methods:
 * Range node is used to give the input range and output range.
 
 ![range output](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/range_output.PNG)
+
+Problem 4:
+Use of Report by Exception (rbe)
+
+![rbe_problem](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/rbe_problem.PNG)
+
+Method:
+* A random number generator was used.
+* The number was passed through an "rbe" node.
+* The condition was set as "if the new number is lesser that 50% of previous number, it will be blocked".
+
+![rbe output](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/rbe_output.PNG)
