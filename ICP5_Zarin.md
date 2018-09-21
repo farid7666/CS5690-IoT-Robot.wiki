@@ -77,12 +77,13 @@ Connecting NodeRED with sensortag  and visualizing the data
 
 * At first we downloaded the node for sensor tag.
 * Then all the charts and functions are added according to the requirement.
-* Some problems were faced during the connection of the device with the bluetooth. The problem may be due to the version of PC. To fix this problem, I plan to use another updated computer to try if the problem is fixed.
+* Some problems were faced during the connection of the device with the bluetooth. The problem was due to the version of PC. To solve this, I downloaded a latest versionof bluetooth device.
 * Few commands were run as administrator:
           npm install --global --production windows-build-tools
           npm install noble
 * We installed a tool named "Zadig" as per instruction in "https://github.com/noble/noble#prerequisites"
 * The installation of the tool removed the bluetooth icon from my PC.
+* To solve this problem, bluetooth driver was again installed.
 * Upon reloading the "node-red" page, the sensortag icon gets removed. For that I tried to uninstall the node and reinstall it. This solved the problem.
 
 [LInk for all files for ICP5](https://github.com/farid7666/CS5690-IoT-Robot/tree/master/ICP5_Zarin)
