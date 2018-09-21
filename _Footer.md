@@ -40,6 +40,8 @@ Requirements- http get node, http output node and template node which contains t
 1) connect the http socket with get mode with the url mentioned as your wish.
 2) edit the template with an html we page design in order to get it in the web page.
 3) get the output at the url http://127.0.0.1:1880/hello-headers
+
+by- Mihir Pitale
 --------------------------------------------------------------------------------------------------------------------------
 Issues faced with the use case-
 not able to install sensor-tag and collaborate it with the local host. 
