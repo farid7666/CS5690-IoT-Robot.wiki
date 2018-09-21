@@ -1,8 +1,8 @@
 
-## Objective: 
+#  Objective: 
 To understand the working principle of different nodes in node-red and also connect sensor with own PC and visualize all the sensor related info on NodeRED dashboard 
 
-### Problem 1: 
+##  Problem 1: 
 Create a Random Number Generator and visualize the Numbers depending on number value.
 
 ![Problem 1](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/Random_Number_problem.PNG)
@@ -14,7 +14,7 @@ Methods:
 
 ![Output for random number generator](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/Random_Number_output.PNG)
 
-### Problem 2:
+## Problem 2:
 
 Use of change node in your flow.
 
@@ -26,7 +26,7 @@ Methods:
 
 ![change_node_output](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/change_node_output.PNG)
 
-### Problem 3:
+##  Problem 3:
 
 Use of Range in flow.
 
@@ -38,7 +38,7 @@ Methods:
 
 ![range output](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/range_output.PNG)
 
-### Problem 4:
+## Problem 4:
 Use of Report by Exception (rbe)
 
 ![rbe_problem](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/rbe_problem.PNG)
@@ -50,7 +50,7 @@ Method:
 
 ![rbe output](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/rbe_output.PNG)
 
-### Problem 5:
+##  Problem 5:
 
 Creating an html page 
 
@@ -63,7 +63,8 @@ Method:
 
 ![html_output](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/html_output.PNG)
 
-ICP:
+# ICP:
 
-### Problem:
+##  Problem:
 Connecting NodeRED with sensortag  and visualizing the data
+
