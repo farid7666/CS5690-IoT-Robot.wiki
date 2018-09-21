@@ -8,7 +8,7 @@ Connecting NodeRED with sensortag  and visualizing the data
 Visualize all the sensor related info on NodeRED dashboard 
 
 ### Problem 1: 
-Create a Random Number Generator and visualize the Numbers
+Create a Random Number Generator and visualize the Numbers depending on number value.
 
 ![Problem 1](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/Random_Number_problem.PNG)
 
