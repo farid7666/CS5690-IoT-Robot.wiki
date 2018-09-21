@@ -1,11 +1,6 @@
-![ICP 5](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/problem.PNG)
-
-# Problem:
-
-Connecting NodeRED with sensortag  and visualizing the data
 
 ## Objective: 
-Visualize all the sensor related info on NodeRED dashboard 
+To understand the working principle of different nodes in node-red and also connect sensor with own PC and visualize all the sensor related info on NodeRED dashboard 
 
 ### Problem 1: 
 Create a Random Number Generator and visualize the Numbers depending on number value.
@@ -67,3 +62,8 @@ Method:
 * Upon insertion, a html page was created.
 
 ![html_output](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/html_output.PNG)
+
+ICP:
+
+### Problem:
+Connecting NodeRED with sensortag  and visualizing the data
