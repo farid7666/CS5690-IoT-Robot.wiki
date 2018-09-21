@@ -43,7 +43,7 @@ Methods:
 
 ![range output](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/range_output.PNG)
 
-Problem 4:
+### Problem 4:
 Use of Report by Exception (rbe)
 
 ![rbe_problem](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/rbe_problem.PNG)
@@ -54,3 +54,15 @@ Method:
 * The condition was set as "if the new number is lesser that 50% of previous number, it will be blocked".
 
 ![rbe output](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/rbe_output.PNG)
+
+### Problem 5:
+
+Creating an html page 
+
+![html_problem](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/html.PNG)
+
+Method:
+* Flow was created according to the above mentioned figure.
+* Upon insertion, a html page was created.
+
+![html_output](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/html_output.PNG)
