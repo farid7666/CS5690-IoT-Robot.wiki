@@ -21,8 +21,7 @@ Methods:
 
 Use of change node in your flow.
 
-![Change node problem](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/Random_Number_problem.PNG)
-
+![change node problem](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP5_Zarin/change_node_problem.PNG)
 ### Methods:
 * Input is "Hello".
 * Which is changed to "Bye" by the "change" command.
