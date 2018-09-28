@@ -17,6 +17,8 @@ Create a node using javascript which can convert temperature from Celsius/Centig
 * The output temperature in Fahrenheit for input 32' Celsius is given in the output. 
 
 ![output for celsius to fahrenheit](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP6_Zarin/celsius_fahrenheit_output.PNG)
+
+[Codes for Celsius to Fahrenheit conversion](https://github.com/farid7666/CS5690-IoT-Robot/tree/master/ICP6_Zarin/Code_celsius_fahrenheit)
 # Problem 2: 
 Interfacing Arduino with Node-RED
 
