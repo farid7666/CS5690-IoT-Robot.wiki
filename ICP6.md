@@ -33,8 +33,10 @@ Create a Traffic Simulator on Arduino using Node-RED
 * A switch node with three output was introduced which will send value to different output depending on the input from the function.
 * Three toggle nodes was introduced for each switch case, which will look for the output of the other switch and depending on them gives output to different pin.
 * Pin 9 was given to the green LED, pin 11 to the yellow LED and pin 13 for the red LED.
-* The code and the output is given below.
+* The code and the output is given below. 
 ![Circuit_traffic_signal_node-red](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP6_Zarin/Traffic_signal_arduino_circuit.jpg)
+
+[Code for Traffic signal using node-red](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP6_Zarin/Source-code_traffic_signal_node-red.txt)
 
 # Problem 3 (Extra Point): 
 Controlling Arduino from dashboard.
