@@ -21,7 +21,7 @@ Create a node using javascript which can convert temperature from Celsius/Centig
 [Codes for Celsius to Fahrenheit conversion](https://github.com/farid7666/CS5690-IoT-Robot/tree/master/ICP6_Zarin/Code_celsius_fahrenheit)
 # Problem 2: 
 Interfacing Arduino with Node-RED
-
+![traffic signal using node-red flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP6_Zarin/Traffic_signal_arduino_flow.png)
 ## Objective: 
 Create a Traffic Simulator on Arduino using Node-RED
 
@@ -34,6 +34,7 @@ Create a Traffic Simulator on Arduino using Node-RED
 * Three toggle nodes was introduced for each switch case, which will look for the output of the other switch and depending on them gives output to different pin.
 * Pin 9 was given to the green LED, pin 11 to the yellow LED and pin 13 for the red LED.
 * The code and the output is given below.
+![Circuit_traffic_signal_node-red](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP6_Zarin/Traffic_signal_arduino_circuit.jpg)
 
 # Problem 3 (Extra Point): 
 Controlling Arduino from dashboard.
