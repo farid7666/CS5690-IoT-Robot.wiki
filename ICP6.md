@@ -34,14 +34,18 @@ Create a Traffic Simulator on Arduino using Node-RED
 * Three toggle nodes was introduced for each switch case, which will look for the output of the other switch and depending on them gives output to different pin.
 * Pin 9 was given to the green LED, pin 11 to the yellow LED and pin 13 for the red LED.
 * The code and the output is given below. 
+
 ![Circuit_traffic_signal_node-red](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP6_Zarin/Traffic_signal_arduino_circuit.jpg)
 
 [Code for Traffic signal using node-red](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP6_Zarin/Source-code_traffic_signal_node-red.txt)
 
 # Problem 3 (Extra Point): 
 Controlling Arduino from dashboard.
+![Traffic signal from dashboard](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP6_Zarin/Traffic_signal_dashboard_flow.png)
 ## Objective: 
 To control the traffic light from dashboard of node-red.
 ### Method: 
 * We created the flow as per the given diagram.
-* At the 
+* At the dashboard, if any of the switch is turned on, the corresponding LED will turn on.
+* The figure of the dashboard is given below.
+[traffic signal from dashboard](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP6_Zarin/Traffic_signal_dashboard_output.png)
