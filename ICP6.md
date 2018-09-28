@@ -48,4 +48,7 @@ To control the traffic light from dashboard of node-red.
 * We created the flow as per the given diagram.
 * At the dashboard, if any of the switch is turned on, the corresponding LED will turn on.
 * The figure of the dashboard is given below.
-[traffic signal from dashboard](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP6_Zarin/Traffic_signal_dashboard_output.png)
+
+![traffic signal from dashboard](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP6_Zarin/Traffic_signal_dashboard_output.png)
+
+[Video link for ICP6](https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DztmNT8MWDXA%26feature%3Dshare&h=AT1SSj4HO5N7AtAlgDbaXi8AYBq663Q8GM1dxCPm5YHUEbc7PXzkZ5MQ6a3RBjfbp2RBdbu0OQsQxrAGmNuw-9uV2icuNJduhciuUCdvtS7OJgf4x8i8yWx3pa78h4bpJW_w)
