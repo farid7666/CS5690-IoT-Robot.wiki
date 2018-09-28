@@ -26,5 +26,19 @@ Interfacing Arduino with Node-RED
 Create a Traffic Simulator on Arduino using Node-RED
 
 ### Method:
-* 
-* 
+* At first, we installed Arduino nodes to node-red.
+* Then we created the flow as per the figure.
+* Then a function was created to count from 0 to 2.
+* A delay was introduced to slow the interval between the for loop in the function.
+* A switch node with three output was introduced which will send value to different output depending on the input from the function.
+* Three toggle nodes was introduced for each switch case, which will look for the output of the other switch and depending on them gives output to different pin.
+* Pin 9 was given to the green LED, pin 11 to the yellow LED and pin 13 for the red LED.
+* The code and the output is given below.
+
+# Problem 3 (Extra Point): 
+Controlling Arduino from dashboard.
+## Objective: 
+To control the traffic light from dashboard of node-red.
+### Method: 
+* We created the flow as per the given diagram.
+* At the 
