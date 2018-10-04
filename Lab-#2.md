@@ -5,3 +5,29 @@ An End to End system for visualizing sensor data on node red platform
 ## Objective:
 
 Connect any of the sensor (Light, pressure, temperature etc.) with node red and visualize the data on the dashboard. And post to social net apps.
+
+### Hardware Required:
+
+* Light Sensor
+* Barometer
+* Dust Sensor
+* Temperature Sensor
+* Breadboard
+* Arduino Uno Board
+* Connectors 
+### Platform Used: 
+Node-red
+
+### Methodology: 
+*At first, the flow is created according to the picture given above.
+* The "COM6" port is used to take the input from Arduino Board.
+* Code is uploaded in the Arduino board to take all the sensor values and send them in side a string.
+* Function is created to limit 1 message per second. 
+**Dashboard Visualization:**
+* For dashboard visualization, a function named "Sensor Value" is created.
+* The function has 6 outputs.
+* Inside the function, code is written which take the value of all the sensors which comes as a sting and splits them on the basis of spaces.
+* Then it gives six separate sensor values in an array.
+* Then the elements of the array is returned as the "msg".
+* Six separate gauge type of dashboard is used for visualization of six different types of sensor data.
+![Code for "Sensor value"](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Codes/Code_Sensor_value.png)
