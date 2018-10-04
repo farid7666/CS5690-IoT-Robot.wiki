@@ -18,6 +18,9 @@ Connect any of the sensor (Light, pressure, temperature etc.) with node red and 
 ### Platform Used: 
 Node-red
 
+### Circuit Diagram: 
+Circuit is connected as per requirement. 
+![Circuit Diagram](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/circuit_diagram.jpg) 
 ### Methodology: 
 
 * At first, the flow is created according to the picture given above.
