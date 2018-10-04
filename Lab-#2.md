@@ -50,7 +50,7 @@ Circuit is connected as per requirement.
 
 ![Code for Tweet data](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Codes/Code_Tweet_data.png)
 ### Output: 
-**Dashboard Visualization: ** 
+**Dashboard Visualization**
 ![Dashboard Visualization](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Dashboard_output.png)
 
 **Twitter Visualization:** 
