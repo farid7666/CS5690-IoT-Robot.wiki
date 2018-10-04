@@ -70,15 +70,15 @@ Circuit is connected as per requirement.
 ### Team Member Contribution: 
 **Circuit Connection** 
 
-Farid, Kenton, Mihir, Zarin 
+Farid, Zarin, Kenton, Mihir  
 
 **Coding** 
 
-Farid, Zarin, Kenton, Mihir 
+Kenton, Farid, Zarin 
 
 **Visualization** 
 
-Kenton, Farid 
+Farid, Kenton
 
 **Documentation** 
 
