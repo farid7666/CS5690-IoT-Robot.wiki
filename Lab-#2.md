@@ -24,10 +24,11 @@ Circuit is connected as per requirement.
 
 ### Codes: 
 [Code for Arduino Board](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Codes/Assignment_2.ino) 
-### Methodology: 
 
 ### Node-red Flow: 
 ![node-red flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Node-red_flow.png) 
+
+### Methodology:
 
 * At first, the flow is created according to the picture given above.
 * The "COM6" port is used to take the input from Arduino Board.
