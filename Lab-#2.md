@@ -90,3 +90,5 @@ Farid, Kenton
 
 Zarin, Kenton, Mihir
 
+[Assignment 2 flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Assignment_flow_2.txt)
+
