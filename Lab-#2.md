@@ -66,11 +66,18 @@ Circuit is connected as per requirement.
 
 ### Team Member Contribution: 
 **Circuit Connection** 
+
 Farid, Kenton, Mihir, Zarin 
+
 **Coding** 
+
 Farid, Zarin, Kenton, Mihir 
+
 **Visualization** 
+
 Kenton, Farid 
+
 **Documentation** 
+
 Zarin, Kenton, Mihir
 
