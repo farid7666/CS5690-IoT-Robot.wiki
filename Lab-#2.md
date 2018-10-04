@@ -19,6 +19,7 @@ Connect any of the sensor (Light, pressure, temperature etc.) with node red and 
 Node-red
 
 ### Methodology: 
+
 *At first, the flow is created according to the picture given above.
 * The "COM6" port is used to take the input from Arduino Board.
 * Code is uploaded in the Arduino board to take all the sensor values and send them in side a string.
@@ -40,4 +41,5 @@ Node-red
 * Then a limiting function is used to limit 1 data per 15 second.
 * Then an "rbe" function is used to block the twitter output if the sensor data matches the previous one.
 * After that, a twitter node is used in which all the information for the twitter account is given. 
+
 ![Code for Tweet data](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Codes/Code_Tweet_data.png)
