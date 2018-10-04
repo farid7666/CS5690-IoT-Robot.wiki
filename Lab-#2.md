@@ -58,6 +58,10 @@ Circuit is connected as per requirement.
 
 ![Code for tweet data](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Codes/Code_Tweet_data.png)
 
+### Threshold for updating to Twitter:
+
+If there is any change in the value from the sensors, it will update the data. Otherwise, data will not be updated. 
+
 ### Output: 
 **Dashboard Visualization**
 ![Dashboard Visualization](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Dashboard_output.png)
