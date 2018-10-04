@@ -19,6 +19,7 @@ Connect any of the sensor (Light, pressure, temperature etc.) with node red and 
 Node-red
 
 ### Circuit Diagram: 
+
 Circuit is connected as per requirement. 
 ![Circuit Diagram](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/circuit_diagram.jpg) 
 
@@ -33,6 +34,7 @@ Circuit is connected as per requirement.
 ### Methodology:
 
 * At first, the flow is created according to the picture given above.
+* Instead of using Arduino output node in the flow, we used "COM" port which acts as serial port and convenient to use.
 * The "COM6" port is used to take the input from Arduino Board.
 * Code is uploaded in the Arduino board to take all the sensor values and send them in side a string.
 * Limiting Function is created to limit 1 message per second. 
@@ -54,7 +56,8 @@ Circuit is connected as per requirement.
 * Then an "rbe" function is used to block the twitter output if the sensor data matches the previous one.
 * After that, a twitter node is used in which all the information for the twitter account is given. 
 
-![Code for Tweet data](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Codes/Code_Tweet_data.png)
+![Code for tweet data](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Codes/Code_Tweet_data.png)
+
 ### Output: 
 **Dashboard Visualization**
 ![Dashboard Visualization](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Dashboard_output.png)
