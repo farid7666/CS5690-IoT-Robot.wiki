@@ -21,6 +21,9 @@ Node-red
 ### Circuit Diagram: 
 Circuit is connected as per requirement. 
 ![Circuit Diagram](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/circuit_diagram.jpg) 
+
+### Codes: 
+[Code for Arduino Board](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Codes/Assignment_2.ino) 
 ### Methodology: 
 
 * At first, the flow is created according to the picture given above.
