@@ -22,7 +22,8 @@ Node-red
 *At first, the flow is created according to the picture given above.
 * The "COM6" port is used to take the input from Arduino Board.
 * Code is uploaded in the Arduino board to take all the sensor values and send them in side a string.
-* Function is created to limit 1 message per second. 
+* Limiting Function is created to limit 1 message per second. 
+
 **Dashboard Visualization:**
 * For dashboard visualization, a function named "Sensor Value" is created.
 * The function has 6 outputs.
@@ -31,3 +32,12 @@ Node-red
 * Then the elements of the array is returned as the "msg".
 * Six separate gauge type of dashboard is used for visualization of six different types of sensor data.
 ![Code for "Sensor value"](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Codes/Code_Sensor_value.png)
+
+**Twitter Visualization**  
+* For the twitter visualization, a function called "Tweet data" is created in which the input string containing all the sensor data is split in respect to the spaces. And all the values are taken is an array.
+* Tag and unit for all the sensor data are added accordingly.
+* Inside a for loop, all the information are matched.
+* Then a limiting function is used to limit 1 data per 15 second.
+* Then an "rbe" function is used to block the twitter output if the sensor data matches the previous one.
+* After that, a twitter node is used in which all the information for the twitter account is given. 
+![Code for Tweet data](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Codes/Code_Tweet_data.png)
