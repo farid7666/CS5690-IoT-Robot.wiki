@@ -49,3 +49,9 @@ Circuit is connected as per requirement.
 * After that, a twitter node is used in which all the information for the twitter account is given. 
 
 ![Code for Tweet data](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Codes/Code_Tweet_data.png)
+### Output: 
+**Dashboard Visualization: ** 
+![Dashboard Visualization](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Dashboard_output.png)
+
+**Twitter Visualization:** 
+![Twitter Visualization](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Twitter_output.png)
