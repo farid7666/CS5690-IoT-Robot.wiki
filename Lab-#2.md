@@ -20,7 +20,7 @@ Node-red
 
 ### Methodology: 
 
-*At first, the flow is created according to the picture given above.
+* At first, the flow is created according to the picture given above.
 * The "COM6" port is used to take the input from Arduino Board.
 * Code is uploaded in the Arduino board to take all the sensor values and send them in side a string.
 * Limiting Function is created to limit 1 message per second. 
