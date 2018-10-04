@@ -55,12 +55,14 @@ Circuit is connected as per requirement.
 * Then a limiting function is used to limit 1 data per 15 second.
 * Then an "rbe" function is used to block the twitter output if the sensor data matches the previous one.
 * After that, a twitter node is used in which all the information for the twitter account is given. 
+* For the threshold part, it takes the temperature value from the Sensor value function and checks if it crosses the threshold. 
+* If the threshold is reached, a warning sign is posted in the Twitter account.
 
 ![Code for tweet data](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Codes/Code_Tweet_data.png)
 
 ### Threshold for updating to Twitter:
 
-If there is any change in the value from the sensors, it will update the data. Otherwise, data will not be updated. 
+If the temperature goes above 20'C, it will post a warning in the twitter. It will not give the warning if the temperature is same as the previous one. It will post the warning only once for a same temperature. 
 
 ### Output: 
 **Dashboard Visualization**
