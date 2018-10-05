@@ -20,7 +20,9 @@ Integrate sensor-tag with Raspberry PI and visualize the different sensor data.
 
 ### Visualization:  
 ![dashboard visualization ](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP7/Documentation/dashboard_visualization.png)  
-### Video link:  
+### Video Link:  
 [video link](https://www.youtube.com/watch?v=U96bU_tPtAE&feature=youtu.be)  
 ### Code Link:  
-[flow code](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP7/Code/Code_flow.jpg)
+[flow code](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP7/Code/Code_flow.jpg)  
+### Documentation Link:  
+[Link for all documentation](https://github.com/farid7666/CS5690-IoT-Robot/tree/master/Assignment_2)
