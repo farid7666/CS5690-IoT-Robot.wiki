@@ -26,7 +26,9 @@ Circuit is connected as per requirement.
 ### Codes: 
 [Code for Arduino Board](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Codes/Assignment_2.ino)
 
-[Link for all codes used ](https://github.com/farid7666/CS5690-IoT-Robot/tree/master/Assignment_2/Codes) 
+[Link for all codes used ](https://github.com/farid7666/CS5690-IoT-Robot/tree/master/Assignment_2/Codes)   
+[Video link](https://www.youtube.com/watch?v=U96bU_tPtAE&feature=youtu.be)
+[Assignment 2 flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Assignment_flow_2.txt)
 
 ### Node-red Flow: 
 ![node-red flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Node-red_flow.png) 
@@ -90,5 +92,5 @@ Farid, Kenton
 
 Zarin, Kenton, Mihir
 
-[Assignment 2 flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Assignment_flow_2.txt)
+
 
