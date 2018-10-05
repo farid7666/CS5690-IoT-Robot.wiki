@@ -23,11 +23,6 @@ Node-red
 Circuit is connected as per requirement. 
 ![Circuit Diagram](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/circuit_diagram.jpg) 
 
-### Link: 
-[Code for Arduino Board](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Codes/Assignment_2.ino)  
-[Link for all codes used ](https://github.com/farid7666/CS5690-IoT-Robot/tree/master/Assignment_2/Codes)   
-[Video link](https://www.youtube.com/watch?v=U96bU_tPtAE&feature=youtu.be)  
-[Assignment 2 flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Assignment_flow_2.txt)
 
 ### Node-red Flow: 
 ![node-red flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Node-red_flow.png) 
@@ -72,8 +67,8 @@ If the temperature goes above 20'C, it will post a warning in the twitter. It wi
 **Twitter Visualization:** 
 ![Twitter Visualization](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Twitter_output.png)
 
-### Video: 
-
+### Video:   
+[Video link](https://www.youtube.com/watch?v=U96bU_tPtAE&feature=youtu.be)  
 ### Team Member Contribution: 
 **Circuit Connection** 
 
@@ -89,7 +84,13 @@ Farid, Kenton
 
 **Documentation** 
 
-Zarin, Kenton, Mihir
+Zarin, Kenton, Mihir  
+
+### Link: 
+[Code for Arduino Board](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Codes/Assignment_2.ino)  
+[Link for all codes used ](https://github.com/farid7666/CS5690-IoT-Robot/tree/master/Assignment_2/Codes)   
+[Video link](https://www.youtube.com/watch?v=U96bU_tPtAE&feature=youtu.be)  
+[Assignment 2 flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_2/Assignment_flow_2.txt)
 
 
 
