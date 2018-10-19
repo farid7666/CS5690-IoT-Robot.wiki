@@ -24,7 +24,7 @@ Finger Print Sensor Module or Finger Print Scanner is a module which captures fi
 * Then we uploaded the code in Arduino Board.
 * Upon compiling the code, the LCD asks for the enrollment of the users by ID.
 * We needed to save our finger print for corresponding ID.
-* But due to some Arduino version problem, there was a problem. But connection and everything was okay. 
+* But due to some Arduino version problem, there was a problem. It was showing an error called "communication error". But connection and everything was okay. We also tried different software named "SFG software".
 ### Code for Arduino:  
 [Code_fingerprint](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP8/Documentation/fingerprint.ino)  
 
