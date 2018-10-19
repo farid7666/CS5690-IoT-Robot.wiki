@@ -16,4 +16,6 @@ Finger Print Sensor Module or Finger Print Scanner is a module which captures fi
 * Buzzer
 * 16x2 LCD
 * Bread Board  
+### Circuit Diagram:  
+![Circuit diagram](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP8/circuit_diagram.png)  
 ### Methodology:  
