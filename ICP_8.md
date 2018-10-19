@@ -38,3 +38,16 @@ Connect Arduino Uno Board and Raspberry PI together.
 * Power
 * Connecting wires
 * Bread Board 
+![Raspberry PI LEd](https://github.com/farid7666/CS5690-IoT-Robot/wiki/ICP_8)  
+![Raspberry PI Arduino](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP8/Visualization/Raspberry_PI_Arduino.PNG)  
+### Methodology:  
+* We connected the LED with Raspberry PI.
+* And Raspberry PI is connected with Arduino.
+* Given code is uploaded to the Arduino board as well as Raspberry PI.  
+* Upon compilation, the LED light blinks each time it gets data from Arduino Board.  
+### Code:  
+[Raspberry PI python code](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP8/Documentation/Raspberry_PI_code.txt)  
+[Arduino code](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP8/Documentation/Arduino%20COde.txt)
+
+### Video Link:  
+[Video link](https://www.youtube.com/watch?v=FAgz-dfMWiA&feature=share)  
