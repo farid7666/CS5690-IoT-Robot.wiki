@@ -38,7 +38,8 @@ Connect Arduino Uno Board and Raspberry PI together.
 * Power
 * Connecting wires
 * Bread Board 
-![Raspberry PI LEd](https://github.com/farid7666/CS5690-IoT-Robot/wiki/ICP_8)  
+![Raspberry PI LEd](https://github.com/farid7666/CS5690-IoT-Robot/wiki/ICP_8) 
+ 
 ![Raspberry PI Arduino](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP8/Visualization/Raspberry_PI_Arduino.PNG)  
 ### Methodology:  
 * We connected the LED with Raspberry PI.
