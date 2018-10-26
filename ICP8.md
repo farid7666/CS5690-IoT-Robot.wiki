@@ -6,15 +6,24 @@ Android App Development Using MIT App Inventor.
 * Generate notification in the android app.  
 ### Methodology:  
 * Connection is given with LED, bread board and Arduino Board. Power for bluetooth sensor is given as 3.3V.
+
 ![Circuit diagram](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Visualizaton/Circuit%20diagram.PNG)  
+
 * New project is created in MIT app inventor.
 * Visualization is created in the app. Bluetooth, Power on ans Power off buttons are there.  
-![Visualization in app](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Visualizaton/App_visualization.PNG)  
+
+![Visualization in app](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Visualizaton/App_visualization.PNG) 
+ 
 * Clock and bluetooth is also added. 
-* Then block is created in block editor.
+* Then block is created in block editor.  
+
 ![block without notification](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Visualizaton/block_without_notification.PNG)  
+
 * Then MIT AI2 companion app is installed in android device.
 * Then code is built and QR code is generated in MIT app.
 * Then the QR code is scanned in MIT AI2 companion app.
 * It shows the visualization in the android device now.
 * And it possible to control the LED via Arduino board through android. 
+* The full connection is given as below: 
+
+![Full connection](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Visualizaton/Full%20connection.jpg)  
