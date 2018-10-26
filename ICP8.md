@@ -41,6 +41,9 @@ Android App Development Using MIT App Inventor.
 ## Sending Notification to Android:  
 * The Designer is modified for notification sending.
 * We also changed the block according to the figure given below. 
+
+![Block with notification](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Visualizaton/block_with_notification.PNG)
+
 * Then the notification is visible in the Android. 
 
 ![Android with notification](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Visualizaton/Android_visualization_with_notification.jpg)
