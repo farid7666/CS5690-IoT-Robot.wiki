@@ -15,7 +15,7 @@ Android App Development Using MIT App Inventor.
 ### Methodology:  
 * Connection is given with LED, bread board and Arduino Board. Power for Bluetooth sensor is given as 3.3V.
 
-![Circuit diagram](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Visualizaton/Circuit%20diagram.PNG)  
+![Circuit diagram](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Visualizaton/Circuit%20diagram.PNG)  
 
 * New project is created in MIT app inventor.
 * Visualization is created in the app under Designer tab. Bluetooth, Power on ans Power off buttons are there.  
