@@ -39,7 +39,15 @@ Android App Development Using MIT App Inventor.
 [Arduino Code ](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Documentation/Android_LED.ino)  
 [App inventor code](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Documentation/ArduinoLEDControl.aia)  
 
-# Part 2:    
+# Part 2:
+## Required Material:  
+* Arduino Uno
+* Bread Board 
+* Bluetooth Module
+* LED
+* Connectors
+* 1K resistor  
+### Methodology:      
 * The Designer is modified for notification sending.
 * A new extension is added for notification.
 * We also changed the block according to the figure given below. 
@@ -51,10 +59,16 @@ Android App Development Using MIT App Inventor.
 ## Video Link:
 [Video for LED control with MIT app using Arduino](https://www.youtube.com/watch?v=u6uTVgjnLNc&fbclid=IwAR3f5VBnshWA-S4xyLqHItMbQgFkF-nHJFZqgQwF7K-mqDXGTa2t5-qczrA)
 
-# Part 3:   
+# Part 3: 
+  
 * Connect any sensor with arduino (We used Light sensor).
 * Display the results in android app develop using MIT App inventor
-* Generate notification for example if you are using temperature sensor, if the temperature hikes above 80F it should generate a notification in the android app.  
+* Generate notification for example if you are using temperature sensor, if the temperature hikes above 80F it should generate a notification in the android app. 
+## Required Material:  
+* Arduino Uno
+* Bread Board 
+* Light Sensor
+
 ### Methodology:  
 * Light sensor is connected with the arduino board.
 * MIT project is created.
