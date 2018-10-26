@@ -4,6 +4,14 @@ Android App Development Using MIT App Inventor.
 * Connect any sensor with arduino.  
 * Display the results in android app develop using MIT App inventor.  
 * Generate notification in the android app.  
+## Required Material:  
+* Arduino Uno
+* Bread Board 
+* Bluetooth Module
+* LED
+* Connectors
+* 1K resistor  
+
 ### Methodology:  
 * Connection is given with LED, bread board and Arduino Board. Power for bluetooth sensor is given as 3.3V.
 
