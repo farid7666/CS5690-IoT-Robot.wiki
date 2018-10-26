@@ -1,7 +1,7 @@
 # Problem:  
 Android App Development Using MIT App Inventor.  
 ## Objective:  
-* Connect any sensor with arduino.  
+* Connect any sensor with Arduino.  
 * Display the results in android app develop using MIT App inventor.  
 * Generate notification in the android app.  
 ## Required Material:  
@@ -13,16 +13,16 @@ Android App Development Using MIT App Inventor.
 * 1K resistor  
 
 ### Methodology:  
-* Connection is given with LED, bread board and Arduino Board. Power for bluetooth sensor is given as 3.3V.
+* Connection is given with LED, bread board and Arduino Board. Power for Bluetooth sensor is given as 3.3V.
 
 ![Circuit diagram](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Visualizaton/Circuit%20diagram.PNG)  
 
 * New project is created in MIT app inventor.
-* Visualization is created in the app. Bluetooth, Power on ans Power off buttons are there.  
+* Visualization is created in the app under Designer tab. Bluetooth, Power on ans Power off buttons are there.  
 
 ![Visualization in app](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Visualizaton/App_visualization.PNG) 
  
-* Clock and bluetooth is also added. 
+* Clock and Bluetooth is also added. 
 * Then block is created in block editor.  
 
 ![block without notification](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Visualizaton/block_without_notification.PNG)  
@@ -35,3 +35,12 @@ Android App Development Using MIT App Inventor.
 * The full connection is given as below: 
 
 ![Full connection](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Visualizaton/Full%20connection.jpg)  
+## Code:  
+[Arduino Code ](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Documentation/Android_LED.ino)
+
+## Sending Notification to Android:  
+* The Designer is modified for notification sending.
+* We also changed the block according to the figure given below. 
+* Then the notification is visible in the Android. 
+
+![Android with notification](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Visualizaton/Android_visualization_with_notification.jpg)
