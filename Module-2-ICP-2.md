@@ -68,6 +68,8 @@ Android App Development Using MIT App Inventor.
 ## Code:  
 [Arduino code](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Light_sensor/Documentation/Light.ino)  
 [App inventor  code](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Light_sensor/Documentation/ArdunioSensor.aia)  
+## Video Link:  
+[Video link for Light sensor with MIT app using Arduino](https://www.youtube.com/watch?v=a2D_f9Uadvs&fbclid=IwAR3rSJTpGTGXtyj_i0kKlskZmwjkoXyIs8fmVIgA06JI_ivQ6qbw3vmMbVA)
 
 
 
