@@ -1,7 +1,7 @@
-# Problem:  
+# Problem 1:  
 Android App Development Using MIT App Inventor.  
 ## Objective:  
-* Connect any sensor with Arduino.  
+* Connect and control LED with Arduino.  
 * Display the results in android app develop using MIT App inventor.  
 * Generate notification in the android app.  
 ## Required Material:  
@@ -47,4 +47,11 @@ Android App Development Using MIT App Inventor.
 
 * Then the notification is visible in the Android. 
 
-![Android with notification](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Visualizaton/Android_visualization_with_notification.jpg)
+## Video Link:
+[Video for LED control with MIT app using Arduino](https://www.youtube.com/watch?v=u6uTVgjnLNc&fbclid=IwAR3f5VBnshWA-S4xyLqHItMbQgFkF-nHJFZqgQwF7K-mqDXGTa2t5-qczrA)
+
+# Problem 2:  
+* Connect any sensor with arduino (We used Light sensor).
+* Display the results in android app develop using MIT App inventor
+* Generate notification for example if you are using temperature sensor, if the temperature hikes above 80F it should generate a notification in the android app.
+
