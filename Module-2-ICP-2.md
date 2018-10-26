@@ -20,12 +20,12 @@ Android App Development Using MIT App Inventor.
 * New project is created in MIT app inventor.
 * Visualization is created in the app under Designer tab. Bluetooth, Power on ans Power off buttons are there.  
 
-![Visualization in app](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Visualizaton/App_visualization.PNG) 
+![Visualization in app](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Visualizaton/App_visualization.PNG) 
  
 * Clock and Bluetooth is also added. 
 * Then block is created in block editor.  
 
-![block without notification](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Visualizaton/block_without_notification.PNG)  
+![block without notification](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Visualizaton/block_with_notification.PNG)  
 
 * Then MIT AI2 companion app is installed in android device.
 * Then code is built and QR code is generated in MIT app.
@@ -34,9 +34,9 @@ Android App Development Using MIT App Inventor.
 * And it possible to control the LED via Arduino board through android. 
 * The full connection is given as below: 
 
-![Full connection](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Visualizaton/Full%20connection.jpg)  
+![Full connection](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Visualizaton/Full%20connection.jpg)  
 ## Code:  
-[Arduino Code ](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/ICP9/Documentation/Android_LED.ino)
+[Arduino Code ](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Documentation/Android_LED.ino)
 
 ## Sending Notification to Android:  
 * The Designer is modified for notification sending.
