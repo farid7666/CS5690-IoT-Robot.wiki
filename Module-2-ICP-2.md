@@ -1,4 +1,4 @@
-# Problem 1:  
+# Part 1:  
 Android App Development Using MIT App Inventor.  
 ## Objective:  
 * Connect and control LED with Arduino.  
@@ -38,7 +38,7 @@ Android App Development Using MIT App Inventor.
 ## Code:  
 [Arduino Code ](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Documentation/Android_LED.ino)
 
-## Sending Notification to Android:  
+# Part 2:    
 * The Designer is modified for notification sending.
 * A new extension is added for notification.
 * We also changed the block according to the figure given below. 
@@ -50,8 +50,19 @@ Android App Development Using MIT App Inventor.
 ## Video Link:
 [Video for LED control with MIT app using Arduino](https://www.youtube.com/watch?v=u6uTVgjnLNc&fbclid=IwAR3f5VBnshWA-S4xyLqHItMbQgFkF-nHJFZqgQwF7K-mqDXGTa2t5-qczrA)
 
-# Problem 2:  
+# Part 3:   
 * Connect any sensor with arduino (We used Light sensor).
 * Display the results in android app develop using MIT App inventor
-* Generate notification for example if you are using temperature sensor, if the temperature hikes above 80F it should generate a notification in the android app.
+* Generate notification for example if you are using temperature sensor, if the temperature hikes above 80F it should generate a notification in the android app.  
+### Methodology:  
+* Light sensor is connected with the arduino board.
+* MIT project is created.
+* The block diagram is given below: 
+![block diagram](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Light_sensor/Visualization/block_diagram1.png)  
+![block diagram](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Light_sensor/Visualization/block_diagram2.png)
+* Arduino code is written for appropriate sensor.
+* The MIT AI2 companion app shows the light values received from the sensor.
+* If the light sensor value goes below 200, it will send a notification to the android device.  
+![Notification](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Light_sensor/Visualization/notification.jpg)
+
 
