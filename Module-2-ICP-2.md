@@ -68,6 +68,7 @@ Android App Development Using MIT App Inventor.
 * Arduino Uno
 * Bread Board 
 * Light Sensor
+* Bluetooth Module
 
 ### Methodology:  
 * Light sensor is connected with the arduino board.
