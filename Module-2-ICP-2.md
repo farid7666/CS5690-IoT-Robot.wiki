@@ -36,7 +36,8 @@ Android App Development Using MIT App Inventor.
 
 ![Full connection](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Visualizaton/Full%20connection.jpg)  
 ## Code:  
-[Arduino Code ](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Documentation/Android_LED.ino)
+[Arduino Code ](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Documentation/Android_LED.ino)  
+[App inventor code](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Documentation/ArduinoLEDControl.aia)  
 
 # Part 2:    
 * The Designer is modified for notification sending.
@@ -63,6 +64,10 @@ Android App Development Using MIT App Inventor.
 * Arduino code is written for appropriate sensor.
 * The MIT AI2 companion app shows the light values received from the sensor.
 * If the light sensor value goes below 200, it will send a notification to the android device.  
-![Notification](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Light_sensor/Visualization/notification.jpg)
+![Notification](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Light_sensor/Visualization/notification.jpg)  
+## Code:  
+[Arduino code](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Light_sensor/Documentation/Light.ino)  
+[App inventor  code](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP2/Light_sensor/Documentation/ArdunioSensor.aia)  
+
 
 
