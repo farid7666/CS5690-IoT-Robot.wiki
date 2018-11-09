@@ -17,6 +17,7 @@ Design a fire fighting robot prototype with the folowwing cirteria:
 * Normal firefighting robot implementation
 * Control movement of the robot using android
 * You can use motor shield.  
+![Robot structure](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP4/Visualization/Robot.jpg)   
 ### Working Principle:  
 * The robot was connected as per required. 
 * two DC motors are connected to control two wheels.
@@ -24,4 +25,5 @@ Design a fire fighting robot prototype with the folowwing cirteria:
 * Then Arduino code was uploaded to Arduino board.
 * In MIT app inventor, project was created for the controlling of the robot.
 * With MIT AI2 companion, the app can be accessed.
-* By clicking the four switches (Forward, Backward, Left and Right), the movement of the robot can be controlled. 
+* By clicking the four switches (Forward, Backward, Left and Right), the movement of the robot can be controlled.  
+![MIT AI2 companion visualization](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP4/Visualization/MIT%20AI2%20companion%20visualization.jpg)  
