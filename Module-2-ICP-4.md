@@ -27,3 +27,4 @@ Design a fire fighting robot prototype with the folowwing cirteria:
 * With MIT AI2 companion, the app can be accessed.
 * By clicking the four switches (Forward, Backward, Left and Right), the movement of the robot can be controlled.  
 ![MIT AI2 companion visualization](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP4/Visualization/MIT%20AI2%20companion%20visualization.jpg)  
+[Code for Problem 2](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP4/Documentation/arduino_robot.ino)  
