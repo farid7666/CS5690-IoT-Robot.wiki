@@ -13,7 +13,10 @@ At first, we tried to use 000webhost to host a website remotely but were unable 
 
 We then tried to locally host a server on our raspberry pi using node-red. This was slightly more successful as we were able to send an HTTP POST using curl on a different computer on the same network, but we were unable to translate this into a proper HTTP POST request using the ESP8266 on the Arduino (also connected to the same network).
 
-If we were able to construct this HTTP POST request correctly, we could have surely completed the project, but we were not able to do this after several more hours of work.
+If we were able to construct this HTTP POST request correctly, we could have surely completed the project, but we were not able to do this after several more hours of work.  
+![Node red flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP4/Documentation/node_red_flow.png)
+### Code:  
+[Node red flow code](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP4/Documentation/Node_red_flow_code/M2ICP4Nodes.txt)  
 
 ## Problem 2:  
 ### Objective:  
