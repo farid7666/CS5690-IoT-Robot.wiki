@@ -22,6 +22,7 @@ In the past three weeks of IoT/Robot Programming class, we learned how to commun
 * ESP8266
 * Connectors
 * Buzzer 
+* Bluetooth Module  
 ### Platforms:  
 * Node-red 
 * Arduino 
@@ -30,6 +31,16 @@ In the past three weeks of IoT/Robot Programming class, we learned how to commun
 ![Circuit Connection](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_3/Documentation/circuit_connection.jpg)  
 ### Node-red Flow:  
 ![Node-red flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_3/Documentation/node-red_flow.png)  
+### Methodology:  
+* At first, ESP8266 (WIFI module), light sensor and Bluetooth module is connected to Arduino as per circuit connection. 
+* Using Arduino code, the data is fetched from sensor and via WIFI module, it is sent to thingspeak.
+* Node-red is then used to collect the data from thingspeak and send it to firebase database.
+* The data is then extracted from firebase by using MIT app inventor.
+* The result is visualized in chart form in MIT app companion from android device.
+* A turning on and off system is integrated with the whole design which can turn on and off the sending of the data from the sensor. This procedure is controlled with android app via Bluetooth module.
+* A buzzer is also integrated with the system which will make a high pitched sound when the light intensity is too low (<200) and a notification is also sent to mobile.  
+
+
 
 
 
