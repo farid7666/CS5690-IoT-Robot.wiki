@@ -31,6 +31,8 @@ In the past three weeks of IoT/Robot Programming class, we learned how to commun
 ![Circuit Connection](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_3/Documentation/circuit_connection.jpg)  
 ### Node-red Flow:  
 ![Node-red flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_3/Documentation/node-red_flow.png)  
+### MIT App design:  
+![MIT app design](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_3/Documentation/MIT%20app%20design.png)  
 ### Methodology:  
 * At first, ESP8266 (WIFI module), light sensor and Bluetooth module is connected to Arduino as per circuit connection. 
 * Using Arduino code, the data is fetched from sensor and via WIFI module, it is sent to thingspeak.
