@@ -47,7 +47,7 @@ In the past three weeks of IoT/Robot Programming class, we learned how to commun
 [Source code Arduino](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_3/Source%20code/Source_code_arduino/Light_with_wifi_control.ino)  
 [Source code node-red flow ](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_3/Source%20code/Source_code_node_red_flow/lab3Nodes.txt)  
 ### Video Link:  
-
+[Video Link](https://www.youtube.com/watch?v=YGa_81UVn70&fbclid=IwAR1twwCk74GYmtI_ccECp0TOpFD2MwKFsLsqg2iIRXs2qdyGYwXStb1HofA)  
 ### Android app Link:  
 [Android app Link](https://github.com/farid7666/CS5690-IoT-Robot/tree/master/Assignment_3/apk)  
 
