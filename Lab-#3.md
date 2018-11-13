@@ -41,9 +41,13 @@ In the past three weeks of IoT/Robot Programming class, we learned how to commun
 * The result is visualized in chart form in MIT app companion from android device.
 * A turning on and off system is integrated with the whole design which can turn on and off the sending of the data from the sensor. This procedure is controlled with android app via Bluetooth module.
 * A buzzer is also integrated with the system which will make a high pitched sound when the light intensity is too low (<200) and a notification is also sent to mobile.  
+### Visualization:  
+![Android App visualization](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_3/Documentation/Android_App_visualization.jpg)  
 ### Source Code:  
 [Source code Arduino](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_3/Source%20code/Source_code_arduino/Light_with_wifi_control.ino)  
 [Source code node-red flow ](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_3/Source%20code/Source_code_node_red_flow/lab3Nodes.txt)  
+### Video Link:  
+
 
 
 
