@@ -48,6 +48,8 @@ In the past three weeks of IoT/Robot Programming class, we learned how to commun
 [Source code node-red flow ](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_3/Source%20code/Source_code_node_red_flow/lab3Nodes.txt)  
 ### Video Link:  
 
+### Android app Link:  
+[Android app Link](https://github.com/farid7666/CS5690-IoT-Robot/tree/master/Assignment_3/apk)  
 
 
 
