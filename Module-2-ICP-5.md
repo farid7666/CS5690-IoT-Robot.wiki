@@ -18,6 +18,7 @@ The objective of today's ICP is: Hands on Python Programming and introduction to
 * The choreographic flow to show "Hello" gesture and giving the weather update is given below.  
 
 ![Choreographic_flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP5/Documentation/choreographic_flow.png)  
+![Python code for choreographic software](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP5/Documentation/Python_code.png)  
 ### Source Code:  
 [Python code for Choreographic software](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP5/Source_code/weather.py)  
 ### Video:  
