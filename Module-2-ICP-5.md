@@ -8,6 +8,8 @@ The objective of today's ICP is: Hands on Python Programming and introduction to
 * Python
 * Choreographic software  
 
+![NAO robot](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Module2_ICP5/Documentation/nao_robot.png)  
+
 ### Methodology:  
 * At first, we installed "Choreographic" software to control the NAo robot.  
 * Virtual robot can also be controlled with the software.  
