@@ -16,3 +16,6 @@ The objective of today's ICP is: Hands on Python Programming and introduction to
 * When the appropriate port number and IP for the robot is given, it is possible to control the robot from the software.  
 * We included some dialog and gestures for the robot to observe.  
 *  
+
+### Video:  
+[Video Link](https://www.youtube.com/watch?v=IrCzjQ9bj6Q&feature=youtu.be&fbclid=IwAR1S6DJDk1mNoqq_gpzvVRWUIJ9a1-pFenADuvNs_GSS7jjwe53OUbmxG3k)
