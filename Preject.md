@@ -46,6 +46,10 @@ To create a smart home application which would use sensors such as temperature, 
 * The data from theingspeak will also be fetched by “Choregraphe” software through appropriate flow which in turn will be said by NAO robot.
 * Again, in case of a fire, the fire information will be send to thingspeak via Arduino Uno board.
 * That data also will be fetched by “Choregraphe” software through appropriate flow which in turn will be said by NAO robot.  
+### Node-red Flow:  
+### Choregraphe Flow:  
+### MIT app inventor Flow:  
+ 
 ### Feature:  
 * Visualization and control of the temperature, pressure and humidity of the home from a remote place.
 * Sending of an email if the temperature, pressure or humidity goes above a certain set value
