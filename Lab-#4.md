@@ -24,12 +24,11 @@ In the past three weeks of IoT/Robot Programming class, we learned how to commun
 * Arduino 
 * Choregraphe
 * Thingspeak  
-### Circuit Connection:  
 
 ### Node-red Flow:  
-
+![node red flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_4/Documentation/node_red_flow.png)  
 ###  Choregraphe Flow:  
-
+![Choregraphe flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_4/Documentation/choregraphe_flow.png)  
 ### Methodology:  
 * At first, a sensor tag is connected with raspberry Pi via Bluetooth.
 * The sensor tag sends the weather data such as temperature, humidity and pressure inside of the home to the raspberry Pi node-red via Bluetooth.
@@ -38,12 +37,13 @@ In the past three weeks of IoT/Robot Programming class, we learned how to commun
 * Through dialog flow in choregraphe, a conversation is created with NAO robot where it can say the specified weather data.
 * For the firefighting part, if there is any fire at the home, the fire detector will detect the fire and send the notification to thingspeak via Arduino board.
 * That data also will be fetched from thingspeak to choregraphe flow in suach a way that NAO robot will be able to say “There is a fire”.  
+![Choregraphe flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_4/Documentation/choregraphe_flow)  
 ### Conclusion:  
 This assignment integrates of all the ICPs done during the previous three weeks along with the project. During this assignment, we were able to create a IoT smart home application with the NAO robot. Also the fire detection was also integrated with NAO robot.  
 ### Links:  
 [Source code Arduino]()  
-[Source code node-red flow ]()  
-[Source code Choregraphe flow ]()  
+[Source code node-red flow ](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_4/Source%20code/Node_red_flow.txt)   
+[Source code Choregraphe flow ](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_4/Source%20code/choregraphe_code.txt)  
 [Video Link]()  
 
 
