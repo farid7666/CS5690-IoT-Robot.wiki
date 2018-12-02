@@ -42,9 +42,9 @@ In the past three weeks of IoT/Robot Programming class, we learned how to commun
 This assignment integrates of all the ICPs done during the previous three weeks along with the project. During this assignment, we were able to create a IoT smart home application with the NAO robot. Also the fire detection was also integrated with NAO robot.  
 ### Links:  
 [Source code Arduino]()  
-[Source code node-red flow ]()
-[Source code Choregraphe flow ]()
-[Video Link]()
+[Source code node-red flow ]()  
+[Source code Choregraphe flow ]()  
+[Video Link]()  
 
 
 
