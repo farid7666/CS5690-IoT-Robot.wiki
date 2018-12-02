@@ -82,11 +82,11 @@ Using a good number of flame sensors and using more powerful motors and wheels c
 With proper controlling circuitry, it will be possible to control real devices. And also the parameters on those device can also be changed.  
 ### Links:  
 [Link for Video]()    
-[Link for Android App]()    
+[Link for Android App](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Source%20Code/MIT%20app%20inventor%20code/IoTUMKCHackaroo.aia)    
 [Link for Power point slide](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Documentation/IOT-SMART-HOME-Firebot-and-Device-Automation.pptx)   
 [Link for Arduino Source code]()  
 [Link for Node red Flow]()   
 [Links for Choregraphe flow]()  
-[Link for App inventor code](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Source%20Code/MIT%20app%20inventor%20code/IoTUMKCHackaroo.aia)  
+[Link for App inventor flow snippets](https://github.com/farid7666/CS5690-IoT-Robot/tree/master/Project/Documentation/Flow_snippets_app_inventor)  
 [Links for mobile/Email/Text snippets]()  
 
