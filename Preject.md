@@ -45,11 +45,7 @@ To create a smart home application which would use sensors such as temperature, 
 * And a text message and an email will be sent about the fire.  
 * The data from theingspeak will also be fetched by “Choregraphe” software through appropriate flow which in turn will be said by NAO robot.
 * Again, in case of a fire, the fire information will be send to thingspeak via Arduino Uno board.
-* That data also will be fetched by “Choregraphe” software through appropriate flow which in turn will be said by NAO robot.  
-### Node-red Flow:  
-### Choregraphe Flow:  
-### MIT app inventor Flow:  
- 
+* That data also will be fetched by “Choregraphe” software through appropriate flow which in turn will be said by NAO robot.   
 ### Feature:  
 * Visualization and control of the temperature, pressure and humidity of the home from a remote place.
 * Sending of an email if the temperature, pressure or humidity goes above a certain set value
@@ -57,9 +53,10 @@ To create a smart home application which would use sensors such as temperature, 
 * Putting out the fire by splashing water to the fire affected areas in the given proximity.
 * Making a high pitched sound in case of fire which can warn the nearby people.  
 * Controlling the AC, fans, lights via one button build in MIT app inventor application.
-* Using a NAO robot which can say the weather condition at home and also can describe the fire situation if there is any. 
-![Fire fighting robot](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Visualization/Fire_fighting_robot.jpg)   
+* Using a NAO robot which can say the weather condition at home and also can describe the fire situation if there is any.  
 * Economic and cost effective design for a safe environment at home.  
+![Fire fighting robot](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Visualization/Fire_fighting_robot.jpg)   
+  
 ### App Visualization:  
 ![App visualization_home_control](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Visualization/App_visualization_HOME_CONTROL.jpg)  
 ![App visualization home weather](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Visualization/App_visualization_HOME_WEATHER.jpg)  
