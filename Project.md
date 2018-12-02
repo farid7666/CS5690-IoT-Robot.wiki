@@ -81,12 +81,12 @@ Using a good number of flame sensors and using more powerful motors and wheels c
 **Solution:**  
 With proper controlling circuitry, it will be possible to control real devices. And also the parameters on those device can also be changed.  
 ### Links:  
-[Link for Video]()    
+[Link for Video](https://www.youtube.com/watch?v=0Ki5mee7J8k&feature=youtu.be)    
 [Link for Android App](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Source%20Code/MIT%20app%20inventor%20code/IoTUMKCHackaroo.aia)    
 [Link for Power point slide](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Documentation/IOT-SMART-HOME-Firebot-and-Device-Automation.pptx)   
-[Link for Arduino Source code]()  
-[Link for Node red Flow]()   
-[Links for Choregraphe flow]()  
+[Link for Arduino Source code](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Source%20Code/Arduino%20Code/Arduino_code_fire_fighting_robot.ino)  
+[Link for Node red Flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Source%20Code/Node-red%20flow/Node_red_flow.txt)   
+[Links for Choregraphe flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Source%20Code/Choregraphe%20code/choregraphe_code.txt)  
 [Link for App inventor flow snippets](https://github.com/farid7666/CS5690-IoT-Robot/tree/master/Project/Documentation/Flow_snippets_app_inventor)  
-[Links for mobile/Email/Text snippets]()  
+[Links for mobile/Email/Text snippets](https://github.com/farid7666/CS5690-IoT-Robot/tree/master/Project/Visualization/Mobile_email_text_notification_snippets)  
 
