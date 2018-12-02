@@ -89,4 +89,5 @@ With proper controlling circuitry, it will be possible to control real devices. 
 [Links for Choregraphe flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Source%20Code/Choregraphe%20code/choregraphe_code.txt)  
 [Link for App inventor flow snippets](https://github.com/farid7666/CS5690-IoT-Robot/tree/master/Project/Documentation/Flow_snippets_app_inventor)  
 [Links for mobile/Email/Text snippets](https://github.com/farid7666/CS5690-IoT-Robot/tree/master/Project/Visualization/Mobile_email_text_notification_snippets)  
+[Link for Choregraphe flow snippet](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Documentation/Flow_snippets_choregraphe/choregraphe_flow.png)  
 
