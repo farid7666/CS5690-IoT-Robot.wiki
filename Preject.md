@@ -1,5 +1,5 @@
 # Title:  
-IoT Smart Home Application with Fire Fighting Robot  
+IoT Smart Home Application with Fire Fighting Robot and NAO robot
 
 ## Objective:  
 To create a smart home application which would use sensors such as temperature, air, pressure, fire and motion sensor and use all of them together to make a firefighting robot. The system will able to generate notification via Text message, email and Android application. Also, the NAO robot is integrated with the whole system which will be able to say the weather condition as well as the fire situation at home.  
@@ -57,9 +57,19 @@ To create a smart home application which would use sensors such as temperature, 
 * Putting out the fire by splashing water to the fire affected areas in the given proximity.
 * Making a high pitched sound in case of fire which can warn the nearby people.  
 * Controlling the AC, fans, lights via one button build in MIT app inventor application.
-* Using a NAO robot which can say the weather condition at home and also can describe the fire situation if there is any.  
+* Using a NAO robot which can say the weather condition at home and also can describe the fire situation if there is any. 
+![Fire fighting robot](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Visualization/Fire_fighting_robot.jpg)   
 * Economic and cost effective design for a safe environment at home.  
-### Limitations:  
+### App Visualization:  
+![App visualization_home_control](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Visualization/App_visualization_HOME_CONTROL.jpg)  
+![App visualization home weather](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Visualization/App_visualization_HOME_WEATHER.jpg)  
+### Notification and Warning:  
+![Gmail if fire occurs](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Visualization/Mobile_email_text_notification_snippets/Gmail_if_fire_occurs.jpg)  
+![Text if fire occurs](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Visualization/Mobile_email_text_notification_snippets/Text_if_fire_occurs.jpg)
+![Mobile notification warning](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Visualization/Mobile_email_text_notification_snippets/Mobile_notification_warning.jpg)  
+![Mobile text warning](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Visualization/Mobile_email_text_notification_snippets/Mobile_text_warning.jpg)  
+
+### Limitations:    
 **Fire Fighting Robot:**
 * The sensing of the fire is a bit tedious due to the limited number of Infra-Red (IR) flame sensors. As we used only one sensor to detect the fire, we had to use a servo motor which can rotate the sensor 180 degree and detect the fire.  
 * The range of the flame sensor is about 3 feet, so it cannot detect the fire which is far away.  
