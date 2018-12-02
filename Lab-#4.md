@@ -12,6 +12,7 @@ In the past three weeks of IoT/Robot Programming class, we learned how to commun
 * Those data from theingspeak will be fetched by “Choregraphe” software through appropriate flow which in turn will be said by NAO robot.
 * Again, in case of a fire, the fire information will be send to thingspeak via Arduino Uno board.
 * That data also will be fetched by “Choregraphe” software through appropriate flow which in turn will be said by NAO robot.  
+![Nao robot](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_4/Documentation/nao_robot.png)  
 ### Materials Required:  
 * Sensor tag
 * Arduino Uno
@@ -37,14 +38,14 @@ In the past three weeks of IoT/Robot Programming class, we learned how to commun
 * Through dialog flow in choregraphe, a conversation is created with NAO robot where it can say the specified weather data.
 * For the firefighting part, if there is any fire at the home, the fire detector will detect the fire and send the notification to thingspeak via Arduino board.
 * That data also will be fetched from thingspeak to choregraphe flow in suach a way that NAO robot will be able to say “There is a fire”.  
-![Choregraphe flow](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_4/Documentation/choregraphe_flow)  
+ 
 ### Conclusion:  
 This assignment integrates of all the ICPs done during the previous three weeks along with the project. During this assignment, we were able to create a IoT smart home application with the NAO robot. Also the fire detection was also integrated with NAO robot.  
 ### Links:  
-[Source code Arduino]()  
+[Source code Arduino](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_4/Source%20code/Arduino_code_fire_fighting_robot.ino)    
 [Source code node-red flow ](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_4/Source%20code/Node_red_flow.txt)   
 [Source code Choregraphe flow ](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Assignment_4/Source%20code/choregraphe_code.txt)  
-[Video Link]()  
+[Video Link](https://www.youtube.com/watch?v=lywyrAjXFtI&feature=share&fbclid=IwAR1FNPT9GrpK7yKCJS_muhSAPXXbK8-YQnLrZsEZWmzr5B-yAFCuHquUmsI)  
 
 
 
