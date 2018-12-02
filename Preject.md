@@ -62,7 +62,7 @@ To create a smart home application which would use sensors such as temperature, 
 * As we weren't given any water pump, we had to use servo motor to pour water over fire.  
 * Due to the lightness of the whole structure, water weight disrupts the motion of the robot.  
 **Solution:**  
-Using a good number of flame sensors and using more powerful motors and wheels can minimize the above mentioned limitations.  
+Using a good number of flame sensors and using more powerful motors and wheels can minimize the above mentioned limitations.
 **Mobile Application:**  
 * We were able to turn on and off few LEDs which represents the home appliances like Air Conditioner, Light and Fan. Testing was not done with original devices.  
 * Also we only turned on and off the devices, but we did not control the levels on those devices, e.g. controlling the temperature on the AC.    
