@@ -68,4 +68,14 @@ Using a good number of flame sensors and using more powerful motors and wheels c
 * We were able to turn on and off few LEDs which represents the home appliances like Air Conditioner, Light and Fan. Testing was not done with original devices.  
 * Also we only turned on and off the devices, but we did not control the levels on those devices, e.g. controlling the temperature on the AC.    
 **Solution:**  
-With proper controlling circuitry, it will be possible to control real devices. And also the parameters on those device can also be changed.
+With proper controlling circuitry, it will be possible to control real devices. And also the parameters on those device can also be changed.  
+### Links:  
+[Link for Video]()    
+[Link for Android App]()    
+[Link for Power point slide](https://github.com/farid7666/CS5690-IoT-Robot/blob/master/Project/Documentation/IOT-SMART-HOME-Firebot-and-Device-Automation.pptx)   
+[Link for Arduino Source code]()  
+[Link for Node red Flow]()   
+[Links for Choregraphe flow]()  
+[Link for App inventor code]()  
+[Links for mobile/Email/Text snippets]()  
+
